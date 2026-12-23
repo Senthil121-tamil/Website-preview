@@ -1,0 +1,10 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth}section{scroll-margin-top:72px}
+body{@apply bg-white text-ink font-sans font-light}
+h1,h2,h3{@apply font-serif leading-tight}
+h2{@apply text-4xl md:text-6xl mb-10}
+.btn{@apply inline-block border border-gold px-6 py-3 text-sm transition hover:bg-gold hover:text-ink}
+.field{@apply w-full border-b border-ink/30 bg-transparent py-3 outline-none focus:border-gold}
+.weave{background:#E8DFD1 repeating-linear-gradient(45deg,#fff6 0 2px,transparent 2px 5px)}
+.line{background:linear-gradient(#C5A572,#C5A572) 0 100%/0 1px no-repeat;transition:background-size .4s}.line:hover{background-size:100% 1px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
